@@ -1,0 +1,6 @@
+let son1 = +prompt("1-sonni kriting")
+let son2 = +prompt("2-sonni kriting")
+console.log(son1 * son2)
+console.log(son1 / son2)
+console.log(son1 - son2)
+console.log(son1 + son2)
